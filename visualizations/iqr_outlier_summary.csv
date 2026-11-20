@@ -1,0 +1,8 @@
+Variable,Q1,Q3,IQR,Lower Bound,Upper Bound,Number of Outliers,Outlier States
+Number Of Factories,240.5,10508.75,10268.25,-15161.875,25911.125,3,"Gujarat, Maharashtra, Tamil Nadu"
+Number of Workers,18121.25,613434.25,595313.0,-874848.25,1506403.75,3,"Gujarat, Maharashtra, Tamil Nadu"
+Invested Capital,546888.5,28986274.25,28439385.75,-42112190.125,71645352.875,2,"Gujarat, Maharashtra"
+Value of Output,960198.25,54346586.5,53386388.25,-79119384.125,134426168.875,3,"Gujarat, Maharashtra, Tamil Nadu"
+Labour Productivity,8.557856296370625,16.205461925091722,7.647605628721097,-2.9135521467110213,27.67687036817337,1,Sikkim
+Output per Factory,1653.6414987796866,8032.706190550548,6379.064691770862,-7914.955538876606,17601.30322820684,1,Sikkim
+Net Profit Margin (%),5.4893447102651685,8.49961132549957,3.0102666152344018,0.9739447874135658,13.015011248351172,7,"Andaman & N. Island, Assam, Himachal Pradesh, Jammu & Kashmir, Ladakh, Sikkim, Uttarakhand"

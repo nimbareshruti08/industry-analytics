@@ -1,0 +1,4 @@
+Test,Statistic,P-value,Interpretation
+Shapiro-Wilk Normality Test,0.8178161246214658,3.753794688404949e-05,Residuals are not normally distributed
+Breusch-Pagan Heteroscedasticity Test,6.060597924889197,0.013823087500663122,Evidence of heteroscedasticity
+Mean Residual,1.862645149230957e-09,,Residual mean is approximately zero

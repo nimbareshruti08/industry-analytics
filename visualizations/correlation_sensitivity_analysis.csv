@@ -1,0 +1,3 @@
+Analysis,Number of Observations,Pearson Correlation
+Original,36,0.9757116992032112
+After excluding Cook's Distance flagged observations,31,0.9765212188581568
