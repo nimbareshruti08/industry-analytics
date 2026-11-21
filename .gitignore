@@ -19,3 +19,6 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Original ASI Excel files (download from official source)
+data/asi_2023_24/*.xls
