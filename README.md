@@ -1,11 +1,10 @@
-
 # Industry Analytics: Annual Survey of Industries (ASI) 2023–24
 
 ## Project Overview
 
-This project performs Exploratory Data Analysis (EDA) on India's manufacturing sector using data from the Annual Survey of Industries (ASI) 2023–24.
+Industry Analytics is an exploratory data analysis project examining India's manufacturing sector using data from the Annual Survey of Industries (ASI) 2023–24.
 
-The objective is to examine industrial performance across industry groups, states, rural and urban areas, and organisation types using Python, statistical analysis, and data visualization.
+The project investigates industrial performance across industry groups, states, rural and urban areas, and organisation types using Python, statistical analysis, and data visualization.
 
 ## Objectives
 
@@ -19,13 +18,10 @@ The objective is to examine industrial performance across industry groups, state
 
 ## Dataset Source
 
-**Dataset:** Annual Survey of Industries (ASI) 2023–24
-
-**Publisher:** Ministry of Statistics and Programme Implementation (MoSPI), Government of India.
-
-**Reference Period:** April 2023 – March 2024.
-
-**Official Dataset:** https://microdata.gov.in/nada/index.php/catalog/256
+- **Dataset:** Annual Survey of Industries (ASI) 2023–24
+- **Publisher:** Ministry of Statistics and Programme Implementation (MoSPI), Government of India.
+- **Reference Period:** April 2023 – March 2024.
+- **Official Dataset:** [Annual Survey of Industries 2023–24](https://microdata.gov.in/nada/index.php/catalog/256)
 
 The project uses seven Excel tables covering industrial characteristics, industry groups, state-wise characteristics, rural-urban distribution, and organisation types.
 
@@ -48,7 +44,7 @@ The project uses seven Excel tables covering industrial characteristics, industr
 ## Project Structure
 
 ```text
-CodeAlpha_Industry_Analytics/
+industry-analytics/
 │
 ├── data/
 │   ├── asi_2023_24/
@@ -75,12 +71,14 @@ CodeAlpha_Industry_Analytics/
 ## Analysis Performed
 
 ### 1. Data Cleaning and Preparation
+
 - Inspected original Excel datasets.
 - Cleaned and standardized column names.
 - Removed irrelevant rows and aggregate records where appropriate.
 - Prepared analysis-ready datasets.
 
 ### 2. Exploratory Data Analysis
+
 - Examined manufacturing industry groups.
 - Analyzed state-wise manufacturing characteristics.
 - Compared rural and urban manufacturing.
@@ -98,12 +96,14 @@ The project calculates:
 - Average Workers per Factory
 
 ### 4. Statistical Analysis
+
 - Descriptive statistics
 - Correlation analysis
 - Outlier detection
 - Influence analysis using Cook's distance
 
 ### 5. Regression Analysis
+
 - Simple linear regression
 - Multiple linear regression
 - Model evaluation
@@ -136,7 +136,7 @@ See the `visualizations/` and `reports/` directories.
 
 ```bash
 git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd CodeAlpha_Industry_Analytics
+cd industry-analytics
 ```
 
 ### 2. Create a virtual environment
@@ -193,6 +193,6 @@ Then execute the relevant analysis scripts according to their input dependencies
 
 ## Author
 
-** Shruti Nimbare**
+**Shruti Nimbare**
 
-Data Analytics Project | Python | Exploratory Data Analysis
+Data Analytics | Python | Exploratory Data Analysis
