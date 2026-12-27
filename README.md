@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-Industry Analytics is an exploratory data analysis project examining India's manufacturing sector using data from the Annual Survey of Industries (ASI) 2023–24.
+Industry Analytics is an end-to-end exploratory data analysis and business intelligence project examining India's manufacturing sector using data from the Annual Survey of Industries (ASI) 2023–24.
 
-The project investigates industrial performance across industry groups, states, rural and urban areas, and organisation types using Python, statistical analysis, and data visualization.
+The project investigates industrial performance across industry groups, states, rural and urban areas, and organisation types using Python, statistical analysis, data visualization, and an interactive 3-page Power BI dashboard.
 
 ## Objectives
 
@@ -15,6 +15,7 @@ The project investigates industrial performance across industry groups, states, 
 - Analyze manufacturing performance by organisation type.
 - Identify relationships between capital investment, employment, and industrial output.
 - Apply statistical analysis and regression techniques to explore manufacturing trends.
+- Present macro, industry-level, and state-level insights through an interactive Power BI dashboard.
 
 ## Dataset Source
 
@@ -39,12 +40,21 @@ The project uses seven Excel tables covering industrial characteristics, industr
 - Seaborn
 - SciPy
 - Scikit-learn
+- Microsoft Power BI
 - Excel / CSV
 
 ## Project Structure
 
 ```text
 industry-analytics/
+│
+├── dashboard/
+│   ├── images/
+│   │   ├── 01_overview.png
+│   │   ├── 02_industry_productivity.png
+│   │   └── 03_state_efficiency.png
+│   ├── dashboard.pdf
+│   └── industry_analytics_asi_2023_24.pbix
 │
 ├── data/
 │   ├── asi_2023_24/
@@ -110,6 +120,35 @@ The project calculates:
 - Cross-validation
 - Multicollinearity assessment using VIF
 
+## Power BI Dashboard
+
+An interactive 3-page Power BI dashboard was built on the cleaned MoSPI ASI 2023–24 datasets using a consistent corporate Navy (`#12239E`) and Bright Blue (`#118DFF`) theme with a built-in page navigator.
+
+### Dashboard Pages
+
+1. **Overview (Executive Overview)**
+   - Macro KPIs: Total Factories, Total Workers, Total Output, and Net Value Added
+   - State-level map, Output vs. Net Value Added comparison, Rural vs. Urban distribution, and Organisation Type breakdown
+
+   ![Executive Overview](dashboard/images/01_overview.png)
+
+2. **Industry & Productivity Analysis**
+   - KPIs: Avg Labour Productivity (`27.93`), Avg Value Added Ratio (`18.89%`), Avg Capital Intensity (`112.67`), and Avg Output per Factory (`18.72K`)
+   - Top 10 Industries by Total Output, Capital Intensity vs. Labour Productivity scatter analysis, and Top 10 Industries by Labour Productivity
+
+   ![Industry & Productivity](dashboard/images/02_industry_productivity.png)
+
+3. **State-Level Efficiency & Rankings**
+   - KPIs: Total States/UTs (`36`), Avg Input-to-Output Ratio (`80.89%`), Avg Fixed Capital (`12.84M`), and Max Net Value Added (`34M`)
+   - Top 10 States by Input-to-Output Ratio (%), Top 10 States by Value Added Ratio (%), and a State Manufacturing Performance Summary table
+
+   ![State Efficiency](dashboard/images/03_state_efficiency.png)
+
+### Dashboard Files
+
+- [Power BI File (`.pbix`)](dashboard/industry_analytics_asi_2023_24.pbix)
+- [Exported Dashboard Report (`.pdf`)](dashboard/dashboard.pdf)
+
 ## Key Findings
 
 - Manufacturing output and employment show strong positive associations in the state-level dataset.
@@ -128,7 +167,7 @@ The project includes charts and analytical reports covering:
 - Organisation-type comparisons
 - Correlation and regression analysis
 
-See the `visualizations/` and `reports/` directories.
+See the `visualizations/`, `reports/`, and `dashboard/` directories.
 
 ## Installation and Setup
 
@@ -187,7 +226,6 @@ Then execute the relevant analysis scripts according to their input dependencies
 ## Future Improvements
 
 - Add multi-year manufacturing trend analysis.
-- Develop an interactive Power BI dashboard.
 - Improve regression models and diagnostic procedures.
 - Explore additional economic and industrial indicators.
 
@@ -195,4 +233,4 @@ Then execute the relevant analysis scripts according to their input dependencies
 
 **Shruti Nimbare**
 
-Data Analytics | Python | Exploratory Data Analysis
+Data Analytics | Python | Power BI | Exploratory Data Analysis
